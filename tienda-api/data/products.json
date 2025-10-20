@@ -1,0 +1,42 @@
+[
+  {
+    "id": 101,
+    "name": "Mate artesanal",
+    "image": "/img/mate.jpg",
+    "stock": 20,
+    "price": 45.5,
+    "category": "bebidas"
+  },
+  {
+    "id": 102,
+    "name": "Taza pintada a mano",
+    "image": "/img/taza.jpg",
+    "stock": 0,
+    "price": 30,
+    "category": "ceramica"
+  },
+  {
+    "id": 103,
+    "name": "Pulsera de hilo",
+    "image": "/img/pulsera.jpg",
+    "stock": 15,
+    "price": 12,
+    "category": "accesorios"
+  },
+  {
+    "id": 104,
+    "name": "Caf\u00e9 org\u00e1nico 250g",
+    "image": "/img/cafe.jpg",
+    "stock": 10,
+    "price": 35,
+    "category": "bebidas"
+  },
+  {
+    "id": 105,
+    "name": "Cuenco andino",
+    "image": "/img/cuenco.jpg",
+    "stock": 8,
+    "price": 0,
+    "category": "ceramica"
+  }
+]

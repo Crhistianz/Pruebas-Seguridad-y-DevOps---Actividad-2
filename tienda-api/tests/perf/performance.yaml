@@ -1,0 +1,24 @@
+config:
+  target: "http://localhost:3000"
+  phases:
+    - duration: 20
+      arrivalRate: 10
+      name: warmup
+    - duration: 30
+      arrivalRate: 30
+      name: steady
+    - duration: 20
+      arrivalRate: 60
+      name: stress
+scenarios:
+  - name: Productos por categoría
+    flow:
+      - get:
+          url: "/api/products?category=bebidas"
+  - name: Login fallido (bloqueo)
+    flow:
+      - post:
+          url: "/api/auth/login"
+          json:
+            username: "ana"
+            password: "incorrecta"

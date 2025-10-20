@@ -1,0 +1,24 @@
+# Node / deps
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Env
+.env
+.env.*
+
+# Coverage / reports
+coverage/
+tests/perf/report.json
+tests/perf/report.html
+artillery-report.json
+artillery-report.html
+
+# Cypress outputs
+cypress/videos/
+cypress/screenshots/
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "name": "Crhistian",
+    "lastName": "Zea",
+    "email": "crhistian@example.com",
+    "phone": "999999999",
+    "username": "crhistian",
+    "passwordHash": "$2a$10$PjQn9B7dG7P2w0c0UeQ6l.0W0X4wE4qfT8x5y5wz9z2q7oQ0lCwE2",
+    "failedAttempts": 4,
+    "blocked": true
+  }
+]
